@@ -11,9 +11,12 @@ export const site = {
   description:
     "Remain studies how local churches reach people, follow up, build relationships across generations, and equip believers for ministry.",
   scripture: {
-    quote: "I chose you and appointed you that you should go and bear fruit and that your fruit should abide.",
+    lead: "I chose you and appointed you that you should go and bear fruit, and that",
+    emphasis: "your fruit should remain",
     reference: "John 15:16",
-    translation: "ESV, excerpt",
+    translation: "NKJV, excerpt",
+    copyright:
+      "Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.",
   },
   equippingScripture: "Ephesians 4:11–12",
 } as const;

@@ -17,13 +17,14 @@ export default function HomePage() {
           <div className="hero-copy">
             <p className="eyebrow">{site.initiative}</p>
             <h1 id="home-heading">What makes <em>fruit remain?</em></h1>
+            <Scripture placement="hero" />
             <p className="hero-lead">{site.supportingMessage}</p>
             <p className="hero-description">
               We study how churches follow up, build relationships across generations, and equip believers to serve.
             </p>
             <div className="hero-actions">
-              <Link href="/research" className="button button-primary">Explore the research</Link>
-              <Link href="/method" className="button button-outline">Discover the method</Link>
+              <Link href="/participate" className="button button-primary">Participate</Link>
+              <Link href="/research" className="button button-outline">Explore the research</Link>
             </div>
           </div>
           <div className="hero-photo">
@@ -63,7 +64,6 @@ export default function HomePage() {
           </div>
         </div>
       </section>
-      <Scripture />
     </>
   );
 }

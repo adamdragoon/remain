@@ -17,15 +17,18 @@ export function PageHeading({ label, title, children }: Readonly<{
   );
 }
 
-export function Scripture() {
+export function Scripture({ placement = "section" }: Readonly<{ placement?: "hero" | "section" }>) {
+  const { lead, emphasis, reference, translation, copyright } = site.scripture;
+
   return (
-    <figure className="scripture">
-      <div className="shell scripture-inner">
-        <blockquote>
-          <p>“{site.scripture.quote}”</p>
-        </blockquote>
-        <figcaption>{site.scripture.reference} <span>· {site.scripture.translation}</span></figcaption>
-      </div>
+    <figure className={placement === "hero" ? "hero-scripture" : "scripture"}>
+      <blockquote>
+        <p>“{lead} <strong>{emphasis}</strong>”</p>
+      </blockquote>
+      <figcaption>
+        {reference} {translation}
+        <small className="scripture-credit">{copyright}</small>
+      </figcaption>
     </figure>
   );
 }

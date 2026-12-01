@@ -18,6 +18,8 @@ Phase 1 establishes the six-route public research website and brand identity. Th
 
 Use forest `#193C30`, sage `#C9E2B7`, ivory `#F1F5E9`, and charcoal `#252D29`. Use Manrope for the interface and body and Lora for headlines and Scripture. Maintain a warm editorial style with generous space, subtle botanical imagery, readable typography, and restrained ornament. Use the SVG sprout mark beside the lowercase wordmark. See [docs/BRAND.md](docs/BRAND.md).
 
+Use the centralized NKJV excerpt of John 15:16 and its Thomas Nelson copyright notice. The homepage hero quotes it directly beneath the headline and emphasizes “your fruit should remain.”
+
 ## Biblical framework
 
 | Person | Function | Scripture | Examples |
