@@ -13,7 +13,7 @@ export function Study({ survey, showEligibility = false }: Readonly<{
     <article className="study" aria-labelledby={survey.id}>
       <div className="study-top">
         <span className="study-icon"><Icon aria-hidden="true" size={21} strokeWidth={1.65} /></span>
-        <p className="study-id">{survey.id} · v{survey.version}</p>
+        <p className="study-id">{survey.id}</p>
       </div>
       <Heading id={survey.id}>{survey.title}</Heading>
       <p className="study-audience">{survey.audience}</p>
@@ -25,12 +25,10 @@ export function Study({ survey, showEligibility = false }: Readonly<{
         </div>
       )}
       <div className="study-footer">
-        <span className="status">{href ? "Recruiting" : "Recruitment closed"}</span>
-        {showEligibility && (href ? (
+        <span className="status">{href ? "Open for responses" : "Recruitment closed"}</span>
+        {showEligibility && href && (
           <a href={href} className="button button-primary" aria-label={`Take the survey: ${survey.title}`}>Take the survey</a>
-        ) : (
-          <button type="button" className="button button-disabled" disabled>Take the survey</button>
-        ))}
+        )}
       </div>
     </article>
   );

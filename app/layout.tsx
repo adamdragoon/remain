@@ -4,7 +4,7 @@ import "@fontsource-variable/manrope";
 import "@fontsource-variable/lora";
 import "@fontsource-variable/lora/wght-italic.css";
 import { SiteFooter, SiteHeader } from "../components/site-shell";
-import { site } from "../content/site";
+import { isProductionDeployment, site } from "../content/site";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     template: `%s | ${site.name}`,
   },
   description: site.description,
-  robots: site.preview ? { index: false, follow: false } : { index: true, follow: true },
+  robots: { index: isProductionDeployment, follow: isProductionDeployment },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: ReactNode }>) {

@@ -7,7 +7,6 @@ export const site = {
   supportingMessage: "Every soul matters. Every saint has a purpose.",
   platform: "Church Discipleship & Mobilization Platform",
   initiative: "Remain Research Initiative",
-  preview: true,
   description:
     "Remain studies how local churches reach people, follow up, build relationships across generations, and equip believers for ministry.",
   scripture: {
@@ -20,6 +19,8 @@ export const site = {
   },
   equippingScripture: "Ephesians 4:11–12",
 } as const;
+
+export const isProductionDeployment = process.env.VERCEL_ENV === "production";
 
 export const navigation = [
   { label: "Research", href: "/research" },
@@ -35,7 +36,6 @@ export const footerNavigation = [
 type Survey = {
   id: string;
   title: string;
-  version: string;
   audience: string;
   description: string;
   eligibility: string;
@@ -47,38 +47,35 @@ export const surveys: readonly Survey[] = [
   {
     id: "RR-001",
     title: "The State of Church Follow-Up",
-    version: "1.1",
     audience: "Pastors and church leaders",
     description:
       "How do churches follow up with visitors and new believers? This survey examines outreach, follow-up, discipleship, and retention, along with how churches invite and equip people to serve.",
-    eligibility: "Specific eligibility criteria will be posted before recruitment opens.",
-    recruitment: "closed",
-    publicUrl: null,
+    eligibility: "Adults aged 18 or older who are familiar with their congregation’s practices and authorized to speak on its behalf. Please submit one response per congregation.",
+    recruitment: "approved",
+    publicUrl: "https://docs.google.com/forms/d/e/1FAIpQLSfynGE4WnQ4SgkBdrhp0QAkKdKT1J1hKUr56BF6G5HQ5MiYVw/viewform",
   },
   {
     id: "RR-002",
     title: "The Discipleship Journey",
-    version: "1.1",
     audience: "Individuals with church experience",
     description:
       "How do people experience church over time? This survey explores follow-up, belonging, spiritual growth, and whether people find opportunities to serve and build relationships across generations.",
-    eligibility: "Specific eligibility criteria will be posted before recruitment opens.",
-    recruitment: "closed",
-    publicUrl: null,
+    eligibility: "Adults aged 18 or older who have visited a Christian church, whether or not they currently attend.",
+    recruitment: "approved",
+    publicUrl: "https://docs.google.com/forms/d/e/1FAIpQLSd5pFePT7zPAHF7rwrIr8qfB_4a9DGA0N4ZjRmFqnfDXhUxOg/viewform",
   },
   {
     id: "RR-006",
     title: "The Untapped Church",
-    version: "1.0 draft",
     audience: "Established churchgoers",
     description:
       "What helps people serve in ways they can sustain? This study explores unused ministry capacity, personal invitations, reciprocal mentoring across generations, satisfaction with serving, and overextension.",
-    eligibility: "Specific eligibility criteria will be posted before recruitment opens.",
+    eligibility: "Eligibility details will be posted when recruitment opens.",
     recruitment: "closed",
     publicUrl: null,
   },
 ];
 
 export function participationUrl(survey: Survey): string | null {
-  return !site.preview && survey.recruitment === "approved" ? survey.publicUrl : null;
+  return isProductionDeployment && survey.recruitment === "approved" ? survey.publicUrl : null;
 }
