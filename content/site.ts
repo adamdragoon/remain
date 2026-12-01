@@ -1,0 +1,64 @@
+export const site = {
+  name: "Remain",
+  wordmark: "remain.",
+  domain: "remain.church",
+  origin: "https://remain.church",
+  tagline: "Fruit that remains.",
+  initiative: "Remain Research Initiative",
+  preview: true,
+  description:
+    "Remain studies how local churches reach people, follow up, build relationships, and cultivate lasting Christian discipleship.",
+  scripture: {
+    quote: "I chose you and appointed you that you should go and bear fruit and that your fruit should abide.",
+    reference: "John 15:16",
+    translation: "ESV, excerpt",
+  },
+} as const;
+
+export const navigation = [
+  { label: "Research", href: "/research" },
+  { label: "The Method", href: "/method" },
+  { label: "About", href: "/about" },
+  { label: "Participate", href: "/participate" },
+] as const;
+
+export const footerNavigation = [
+  { label: "Research transparency", href: "/privacy" },
+] as const;
+
+type Survey = {
+  id: string;
+  title: string;
+  audience: string;
+  description: string;
+  eligibility: string;
+  recruitment: "closed" | "approved";
+  publicUrl: `https://${string}` | null;
+};
+
+export const surveys: readonly Survey[] = [
+  {
+    id: "RR-001",
+    title: "The State of Church Follow-Up",
+    audience: "Pastors and church leaders",
+    description:
+      "How do churches follow up with visitors and new believers? This survey examines outreach, visitor follow-up, relational integration, discipleship practices, and retention outcomes.",
+    eligibility: "Specific eligibility criteria will be posted before recruitment opens.",
+    recruitment: "closed",
+    publicUrl: null,
+  },
+  {
+    id: "RR-002",
+    title: "The Discipleship Journey",
+    audience: "Individuals with church experience",
+    description:
+      "What do people experience along the way? This survey explores church attendance, evangelism, follow-up, friendships, belonging, spiritual development, and retention.",
+    eligibility: "Specific eligibility criteria will be posted before recruitment opens.",
+    recruitment: "closed",
+    publicUrl: null,
+  },
+];
+
+export function participationUrl(survey: Survey): string | null {
+  return !site.preview && survey.recruitment === "approved" ? survey.publicUrl : null;
+}
