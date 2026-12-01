@@ -32,6 +32,7 @@ export const footerNavigation = [
 type Survey = {
   id: string;
   title: string;
+  version: string;
   audience: string;
   description: string;
   eligibility: string;
@@ -43,9 +44,10 @@ export const surveys: readonly Survey[] = [
   {
     id: "RR-001",
     title: "The State of Church Follow-Up",
+    version: "1.1",
     audience: "Pastors and church leaders",
     description:
-      "How do churches follow up with visitors and new believers? This survey examines outreach, visitor follow-up, relational integration, discipleship practices, and retention outcomes.",
+      "How do churches follow up with visitors and new believers? This survey examines outreach, follow-up, discipleship, and retention, along with how churches invite and equip people to serve.",
     eligibility: "Specific eligibility criteria will be posted before recruitment opens.",
     recruitment: "closed",
     publicUrl: null,
@@ -53,9 +55,21 @@ export const surveys: readonly Survey[] = [
   {
     id: "RR-002",
     title: "The Discipleship Journey",
+    version: "1.1",
     audience: "Individuals with church experience",
     description:
-      "What do people experience along the way? This survey explores church attendance, evangelism, follow-up, friendships, belonging, spiritual development, and retention.",
+      "How do people experience church over time? This survey explores follow-up, belonging, spiritual growth, and whether people find opportunities to serve and build relationships across generations.",
+    eligibility: "Specific eligibility criteria will be posted before recruitment opens.",
+    recruitment: "closed",
+    publicUrl: null,
+  },
+  {
+    id: "RR-006",
+    title: "The Untapped Church",
+    version: "1.0 draft",
+    audience: "Established churchgoers",
+    description:
+      "What helps people serve in ways they can sustain? This study explores unused ministry capacity, personal invitations, reciprocal mentoring across generations, satisfaction with serving, and overextension.",
     eligibility: "Specific eligibility criteria will be posted before recruitment opens.",
     recruitment: "closed",
     publicUrl: null,

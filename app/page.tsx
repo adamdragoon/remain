@@ -38,9 +38,9 @@ export default function HomePage() {
             <div>
               <p className="eyebrow">Foundational studies</p>
               <h2 id="studies-heading">What we’re studying</h2>
-              <p>Two surveys will explore how churches follow up and how people experience discipleship.</p>
+              <p>Three studies explore how churches follow up, how people experience discipleship, and what helps established believers serve.</p>
             </div>
-            <Link href="/participate" className="text-link">View both studies</Link>
+            <Link href="/participate" className="text-link">View all three studies</Link>
           </div>
           <div className="study-grid">
             {surveys.map((survey) => <Study key={survey.id} survey={survey} />)}

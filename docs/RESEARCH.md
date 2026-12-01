@@ -2,27 +2,40 @@
 
 Remain studies how churches reach people, follow up, nurture lasting discipleship, and equip established believers for ministry. Its research examines unused ministry capacity, intergenerational relationships, and sustainable service alongside newcomer experiences. John 15:16 describes the outcome we seek. Ephesians 4:11–12 describes leaders’ responsibility to equip believers. The four functions of the Remain Method come from Scripture. Their practical applications are open research questions.
 
+## Research HQ instruments
+
+| ID | Instrument | Version | Mapped question records | Recruitment target |
+| --- | --- | --- | ---: | ---: |
+| RR-001 | The State of Church Follow-Up | 1.1 | 42 | 300 |
+| RR-002 | The Discipleship Journey | 1.1 | 51 | 1,000 |
+| RR-006 | The Untapped Church | 1.0 draft | 32 | 500 |
+| **Total** | | | **125** | **1,800** |
+
+**Technical readiness.** Remain Research HQ recognizes all three instruments. The RR-001 and RR-002 upgrades passed schema validation, and the RR-006 draft was created and integrated. Mapped question records describe the configured instruments. The recruitment figures are planning targets.
+
+**Scientific validation.** Schema validation checks the format of the instruments. Scientific review must address whether questions measure the intended concepts, whether wording and sampling introduce bias, and what conclusions study designs can support. The [proposed mobilization metrics](MOBILIZATION.md#proposed-operational-metrics) also require validation before use.
+
+**Recruitment approval.** Recruitment through the website is closed for all three studies. Confirm eligibility, consent, sampling, and analysis plans before authorizing recruitment. Once a study is approved, only the approved participant-facing link and study materials may be published.
+
 ## Instrument roadmap
 
-| ID | Instrument | Scope and status |
+| ID | Instrument | Scope and next step |
 | --- | --- | --- |
-| RR-001 | The State of Church Follow-Up | Pastors and church leaders. Outreach, visitor follow-up, relational integration, discipleship, and retention. Published in Google Forms. Website recruitment remains closed. |
-| RR-002 | The Discipleship Journey | An existing Google Form about individual experiences of attendance, evangelism, follow-up, relationships, belonging, spiritual development, and retention. Website recruitment remains closed. |
+| RR-001 | The State of Church Follow-Up | Survey for pastors and church leaders about outreach, follow-up, discipleship, retention, and how churches invite and equip people to serve. Review the upgraded instrument before recruitment. |
+| RR-002 | The Discipleship Journey | Survey about follow-up, belonging, spiritual growth, opportunities to serve, and relationships across generations. Review the upgraded instrument before recruitment. |
 | RR-003 | Why I Didn’t Stay | Planned study of people who stopped attending or chose not to return. Explore circumstances and reasons without presuming a single cause. |
 | RR-004 | The Ministry of Follow-Up | Planned study of the people doing follow-up, their training, workload, practices, and support. |
 | RR-005 | Remain 365 | Planned follow-up study on attendance, belonging, and discipleship over a year. The design and follow-up intervals remain to be determined. |
-| RR-006 | The Untapped Church | Next instrument to develop. Study established believers, unused ministry capacity, desire to serve, personal invitations, intergenerational relationships, reciprocal mentorship, ministry satisfaction, and overextension. |
+| RR-006 | The Untapped Church | Prioritize review of the integrated draft. It explores unused ministry capacity, desire to serve, personal invitations, intergenerational relationships, reciprocal mentorship, ministry satisfaction, and overextension. |
 
-RR-006 should include people with and without current roles. Draft questions that distinguish willingness, availability, access to opportunities, and reasons for limiting commitments. Test wording and recruitment for response bias. Finalize eligibility, consent, sampling, and analysis before recruitment. The [proposed mobilization metrics](MOBILIZATION.md#proposed-operational-metrics) need validation before they inform decisions or reports.
-
-RR-001 and RR-002 are administered through **Remain Research HQ**, the existing Google Workspace system. The website does not connect to forms administration, spreadsheets, or individual responses. Keep existing surveys and data infrastructure intact. All website recruitment links remain disabled. Publish only approved study materials and approved participant-facing URLs when recruitment is authorized.
+Review RR-006 wording with people who have current ministry roles and people who do not. Check whether the questions distinguish willingness, availability, access to opportunities, and reasons for limiting commitments.
 
 ## Research library
 
-The library covers evangelism and outreach, personal follow-up, church retention, hospitality and belonging, Christian discipleship, congregational mobilization, intergenerational relationships, volunteer engagement, and ministry sustainability.
+The public library covers evangelism and outreach, personal follow-up, church retention, hospitality and belonging, Christian discipleship, congregational mobilization, intergenerational relationships, volunteer engagement, and ministry sustainability. Each record tracks a permanent identifier, bibliographic details, publication type, research category, study design, sample, population, geography, findings, limitations, original source, data availability, licensing status, possible Remain application, and verification.
 
-Each record tracks a permanent identifier, bibliographic details, publication type, research category, study design, sample, population, geography, findings, limitations, original source, data availability, licensing status, possible Remain application, and verification. [Evidence standards](EVIDENCE-STANDARDS.md) governs publication and records unresolved acquisitions.
+The internal intelligence library contains 21 additional candidate research sources and eight disabled evidence hypotheses awaiting review. Candidate materials must meet the [evidence standards](EVIDENCE-STANDARDS.md) before publication. Hypotheses remain pending research review.
 
 ## Data protection
 
-Participation should be voluntary. Collect only information needed for the approved research purpose. Restrict individual response access to authorized administrators and keep private data and credentials out of source control and the public site. Review grouped results for disclosure risks. Explain possible uses in future commercial software to participants. The website’s preliminary transparency statement does not serve as a legal privacy policy or consent protocol.
+The website operates separately from Research HQ. Keep spreadsheet URLs, form editor URLs, research responses, and credentials out of the repository and public site. Participation should be voluntary. Collect only information needed for the approved research purpose and restrict individual response access to authorized administrators. Review grouped results for disclosure risks. Explain possible uses in future commercial software to participants. The website’s preliminary transparency statement does not serve as a legal privacy policy or consent protocol.

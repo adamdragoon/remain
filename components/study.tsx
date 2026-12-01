@@ -13,7 +13,7 @@ export function Study({ survey, showEligibility = false }: Readonly<{
     <article className="study" aria-labelledby={survey.id}>
       <div className="study-top">
         <span className="study-icon"><Icon aria-hidden="true" size={21} strokeWidth={1.65} /></span>
-        <p className="study-id">{survey.id}</p>
+        <p className="study-id">{survey.id} · v{survey.version}</p>
       </div>
       <Heading id={survey.id}>{survey.title}</Heading>
       <p className="study-audience">{survey.audience}</p>

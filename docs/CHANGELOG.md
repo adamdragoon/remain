@@ -2,6 +2,8 @@
 
 ## Unreleased · Phase 1
 
+- Added RR-006 to the homepage and participation page, updated the RR-001 and RR-002 descriptions, and documented three Research HQ integrations. The site remains in preview with all three participation buttons disabled.
+
 - Expanded the mission to church discipleship and congregational mobilization. Added Ephesians 4:11–12 and documented Mobilize across the four ministry functions.
 - Expanded the public library with nine categories, verified records, stable catalog identifiers, source and reuse notes, and clearly labeled potential Remain applications.
 - Documented six research instruments, prioritized RR-006, and defined eight unvalidated operational measures. Website recruitment remains closed.

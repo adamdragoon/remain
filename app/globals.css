@@ -210,6 +210,10 @@ a, button { -webkit-tap-highlight-color: transparent; }
   gap: 1.25rem;
 }
 
+@media (min-width: 1100px) {
+  .study-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
 .study {
   @apply flex flex-col;
   border: 1px solid var(--line);
