@@ -15,14 +15,14 @@ Remain studies how churches reach people, follow up, nurture lasting discipleshi
 
 **Scientific validation.** Schema validation checks the format of the instruments. Scientific review must address whether questions measure the intended concepts, whether wording and sampling introduce bias, and what conclusions study designs can support. The [proposed mobilization metrics](MOBILIZATION.md#proposed-operational-metrics) also require validation before use.
 
-**Recruitment approval.** Recruitment through the website is closed for all three studies. Confirm eligibility, consent, sampling, and analysis plans before authorizing recruitment. Once a study is approved, only the approved participant-facing link and study materials may be published.
+**Recruitment status.** The State of Church Follow-Up and The Discipleship Journey are open on the production website. The Untapped Church is closed while its study information is finalized.
 
 ## Instrument roadmap
 
 | ID | Instrument | Scope and next step |
 | --- | --- | --- |
-| RR-001 | The State of Church Follow-Up | Survey for pastors and church leaders about outreach, follow-up, discipleship, retention, and how churches invite and equip people to serve. Review the upgraded instrument before recruitment. |
-| RR-002 | The Discipleship Journey | Survey about follow-up, belonging, spiritual growth, opportunities to serve, and relationships across generations. Review the upgraded instrument before recruitment. |
+| RR-001 | The State of Church Follow-Up | Survey for pastors and church leaders about outreach, follow-up, discipleship, retention, and how churches invite and equip people to serve. |
+| RR-002 | The Discipleship Journey | Survey about follow-up, belonging, spiritual growth, opportunities to serve, and relationships across generations. |
 | RR-003 | Why I Didn’t Stay | Planned study of people who stopped attending or chose not to return. Explore circumstances and reasons without presuming a single cause. |
 | RR-004 | The Ministry of Follow-Up | Planned study of the people doing follow-up, their training, workload, practices, and support. |
 | RR-005 | Remain 365 | Planned follow-up study on attendance, belonging, and discipleship over a year. The design and follow-up intervals remain to be determined. |

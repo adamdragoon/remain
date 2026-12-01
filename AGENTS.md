@@ -6,10 +6,10 @@ Our mission is to help local churches reach people, establish relationships, fol
 
 ## Current scope
 
-Phase 1 establishes the six-route public research website and brand identity. The site remains an informational preview until public recruitment is approved. The approval process and original research administration are outside this application. Future phases are described in [docs/ROADMAP.md](docs/ROADMAP.md).
+Phase 1 establishes the six-route public research website and brand identity. The production site can recruit for individual studies with approved public respondent links. Research approval and administration take place outside this application. Future phases are described in [docs/ROADMAP.md](docs/ROADMAP.md).
 
 - Use Next.js App Router, strict TypeScript, Tailwind CSS, Lucide, npm, and the Node version in `.nvmrc`. Keep dependencies on stable, mutually compatible versions and commit the lockfile.
-- Keep route files and metadata handlers in `app/`, shared view components in `components/`, and centralized content in `content/`. `site.ts` holds brand, navigation, preview state, and study configuration. `method.ts` and `research.ts` hold framework and publication content. Keep public assets in `public/`.
+- Keep route files and metadata handlers in `app/`, shared view components in `components/`, and centralized content in `content/`. `site.ts` holds brand, navigation, the deployment environment check, and study configuration. `method.ts` and `research.ts` hold framework and publication content. Keep public assets in `public/`.
 - Default to statically rendered Server Components. Add client code only where interaction requires it. Prefer semantic landmarks and headings, keyboard-operable controls, visible focus, meaningful links, responsive layouts, and verified color contrast. Keep assets and fonts local.
 - Verify with `npm ci`, `npm run lint`, `npm run typecheck`, and `npm run build`. Smoke-test public routes and review desktop, tablet, and mobile layouts when a browser is available. Protect preview access through hosting settings if privacy is required. Crawler controls only govern indexing.
 - Keep Phase 1 free of databases, authentication, payments, analytics, tracking, and personal-information intake. Supabase is a future choice for database and authentication. Leave production deployment and merging to the reviewed release process.

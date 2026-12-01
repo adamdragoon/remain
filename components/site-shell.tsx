@@ -45,7 +45,6 @@ export function SiteFooter() {
         </div>
         <div className="footer-end">
           <span>{site.initiative}</span>
-          {site.preview && <span>Informational preview · Recruitment closed</span>}
         </div>
       </div>
     </footer>

@@ -1,10 +1,9 @@
 import type { MetadataRoute } from "next";
-import { site } from "../content/site";
+import { isProductionDeployment, site } from "../content/site";
 
 export default function robots(): MetadataRoute.Robots {
-  // Let crawlers read the preview's noindex metadata.
   return {
     rules: { userAgent: "*", allow: "/" },
-    ...(site.preview ? {} : { sitemap: `${site.origin}/sitemap.xml` }),
+    sitemap: isProductionDeployment ? `${site.origin}/sitemap.xml` : undefined,
   };
 }
