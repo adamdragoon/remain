@@ -70,9 +70,9 @@ export const surveys: readonly Survey[] = [
     audience: "Established churchgoers",
     description:
       "What helps people serve in ways they can sustain? This study explores unused ministry capacity, personal invitations, reciprocal mentoring across generations, satisfaction with serving, and overextension.",
-    eligibility: "Eligibility details will be posted when recruitment opens.",
-    recruitment: "closed",
-    publicUrl: null,
+    eligibility: "Adults aged 18 or older who currently attend a Christian congregation at least monthly as circumstances permit and have done so for at least one year.",
+    recruitment: "approved",
+    publicUrl: "https://docs.google.com/forms/d/e/1FAIpQLSfjZ1grYJLgIOapp_2CxeKR_h1jsfO0t60p40d4dgEHYg-8fw/viewform",
   },
 ];
 

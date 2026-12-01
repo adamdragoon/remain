@@ -15,7 +15,7 @@ Remain studies how churches reach people, follow up, nurture lasting discipleshi
 
 **Scientific validation.** Schema validation checks the format of the instruments. Scientific review must address whether questions measure the intended concepts, whether wording and sampling introduce bias, and what conclusions study designs can support. The [proposed mobilization metrics](MOBILIZATION.md#proposed-operational-metrics) also require validation before use.
 
-**Recruitment status.** The State of Church Follow-Up and The Discipleship Journey are open on the production website. The Untapped Church is closed while its study information is finalized.
+**Recruitment status.** The State of Church Follow-Up, The Discipleship Journey, and The Untapped Church are open on the production website.
 
 ## Instrument roadmap
 
@@ -26,7 +26,7 @@ Remain studies how churches reach people, follow up, nurture lasting discipleshi
 | RR-003 | Why I Didn’t Stay | Planned study of people who stopped attending or chose not to return. Explore circumstances and reasons without presuming a single cause. |
 | RR-004 | The Ministry of Follow-Up | Planned study of the people doing follow-up, their training, workload, practices, and support. |
 | RR-005 | Remain 365 | Planned follow-up study on attendance, belonging, and discipleship over a year. The design and follow-up intervals remain to be determined. |
-| RR-006 | The Untapped Church | Prioritize review of the integrated draft. It explores unused ministry capacity, desire to serve, personal invitations, intergenerational relationships, reciprocal mentorship, ministry satisfaction, and overextension. |
+| RR-006 | The Untapped Church | Study of unused ministry capacity, desire to serve, personal invitations, intergenerational relationships, reciprocal mentorship, ministry satisfaction, and overextension. |
 
 Review RR-006 wording with people who have current ministry roles and people who do not. Check whether the questions distinguish willingness, availability, access to opportunities, and reasons for limiting commitments.
 
