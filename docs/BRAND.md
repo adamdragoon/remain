@@ -1,6 +1,6 @@
 # Remain brand
 
-The brand name is **Remain**. The wordmark is **remain.** The tagline is **Fruit that remains.** John 15:16 is the biblical foundation. The voice is warm, plainspoken, and careful about what Scripture and research each support.
+The brand name is **Remain**. The wordmark is **remain.** The primary tagline is **Fruit that remains.** The supporting message is **Every soul matters. Every saint has a purpose.** Describe Remain as a Church Discipleship & Mobilization Platform in development. John 15:16 expresses the desired outcome. Ephesians 4:11–12 frames the leader’s role in equipping believers for ministry. The voice is warm, plainspoken, and careful about what Scripture and research each support.
 
 | Color | Value | Use |
 | --- | --- | --- |

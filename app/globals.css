@@ -381,3 +381,17 @@ a, button { -webkit-tap-highlight-color: transparent; }
   .hero-actions { flex-direction: column; align-items: flex-start; }
   .method-grid:not(.detailed-method) { grid-template-columns: minmax(0, 1fr); }
 }
+
+.research-index ul {
+  @apply flex flex-wrap;
+  gap: 0.6rem 1.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.research-category { margin-top: clamp(2rem, 4vw, 3.5rem); scroll-margin-top: 1rem; }
+.research-category h2 { margin-bottom: 1.2rem; }
+.publication h3 { margin-block: 0.5rem; text-wrap: pretty; }
+.publication details { margin-block: 0.75rem; }
+.publication summary { color: var(--color-forest); cursor: pointer; width: fit-content; font-weight: 750; }
+.research-source-list { padding-bottom: 0.55rem; }

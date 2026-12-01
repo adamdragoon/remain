@@ -17,9 +17,9 @@ export default function HomePage() {
           <div className="hero-copy">
             <p className="eyebrow">{site.initiative}</p>
             <h1 id="home-heading">What makes <em>fruit remain?</em></h1>
-            <p className="hero-lead">Reaching people is only the beginning.</p>
+            <p className="hero-lead">{site.supportingMessage}</p>
             <p className="hero-description">
-              We study how local churches follow up, build meaningful relationships, and help people grow into lasting Christian discipleship.
+              We study how churches follow up, build relationships across generations, and equip believers to serve.
             </p>
             <div className="hero-actions">
               <Link href="/research" className="button button-primary">Explore the research</Link>
@@ -54,7 +54,7 @@ export default function HomePage() {
             <div>
               <p className="eyebrow">The Remain Method</p>
               <h2 id="method-heading">Four ministry functions</h2>
-              <p>Scripture informs this proposed framework. Our research will explore how churches put it into practice.</p>
+              <p>Scripture informs this proposed framework. Across all four functions, churches can equip believers to care for and serve one another.</p>
             </div>
             <Link href="/method" className="text-link">Explore the framework</Link>
           </div>

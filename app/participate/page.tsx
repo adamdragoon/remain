@@ -22,6 +22,7 @@ export default function ParticipatePage() {
           <div className="study-grid">
             {surveys.map((survey) => <Study key={survey.id} survey={survey} showEligibility />)}
           </div>
+          <p className="section-note"><strong>Next in development: The Untapped Church.</strong> This planned study will explore what helps established believers serve, learn across generations, and maintain sustainable commitments.</p>
           <p className="section-note">Read about how we intend to handle research information on our <Link href="/privacy" className="text-link">research transparency page</Link>.</p>
         </div>
       </section>

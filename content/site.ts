@@ -4,15 +4,18 @@ export const site = {
   domain: "remain.church",
   origin: "https://remain.church",
   tagline: "Fruit that remains.",
+  supportingMessage: "Every soul matters. Every saint has a purpose.",
+  platform: "Church Discipleship & Mobilization Platform",
   initiative: "Remain Research Initiative",
   preview: true,
   description:
-    "Remain studies how local churches reach people, follow up, build relationships, and cultivate lasting Christian discipleship.",
+    "Remain studies how local churches reach people, follow up, build relationships across generations, and equip believers for ministry.",
   scripture: {
     quote: "I chose you and appointed you that you should go and bear fruit and that your fruit should abide.",
     reference: "John 15:16",
     translation: "ESV, excerpt",
   },
+  equippingScripture: "Ephesians 4:11–12",
 } as const;
 
 export const navigation = [

@@ -1,8 +1,8 @@
 # Remain project context
 
-Remain is a Christian church research, discipleship, and future church management platform. The brand is Remain, the wordmark is lowercase **remain.**, the domain is **remain.church**, and the tagline is **Fruit that remains.** John 15:16 is the foundational Scripture. The GitHub repository is `adamdragoon/remain`. Vercel is the intended hosting provider.
+Remain is a **Church Discipleship & Mobilization Platform** in development. The brand is Remain, the wordmark is lowercase **remain.**, the domain is **remain.church**, and the tagline is **Fruit that remains.** The supporting message is **Every soul matters. Every saint has a purpose.** John 15:16 describes the desired outcome. Ephesians 4:11–12 describes the responsibility of church leaders to equip believers for ministry. The GitHub repository is `adamdragoon/remain`. Vercel is the intended hosting provider.
 
-Our mission is to help local churches reach people, establish relationships, follow up with new believers, and develop lasting Christian discipleship through biblical principles and empirical research. Remain Research conducts original research. Remain Method develops a practical ministry framework. Remain Software is a future subscription platform for follow-up and discipleship.
+Our mission is to help local churches reach people, establish relationships, follow up with new believers, and develop lasting Christian discipleship through biblical principles and empirical research. Help churches mobilize established believers, understand unused ministry capacity, and foster mutually beneficial intergenerational relationships. Remain Research conducts original research. Remain Method develops a practical ministry framework. Remain Software is a future subscription platform for follow-up, discipleship, and congregational mobilization. See [product requirements](docs/PRODUCT.md).
 
 ## Current scope
 
@@ -27,13 +27,15 @@ Use forest `#193C30`, sage `#C9E2B7`, ivory `#F1F5E9`, and charcoal `#252D29`. U
 | Barnabas | Connect | Acts 9:26–27 | Hospitality, friendships, encouragement, and belonging |
 | Timothy | Establish | 1 Thessalonians 3:2 and 2 Timothy 2:2 | Spiritual formation, biblical instruction, personal discipleship, and multiplication |
 
+Mobilize is a capability across all four functions. Enforce individual consent, leadership oversight, confidentiality, and appropriate safeguarding in future relationship features. Age and tenure never qualify someone automatically as a mentor. See [mobilization requirements and unvalidated metrics](docs/MOBILIZATION.md).
+
 Present these as a proposed biblical framework and potential applications to be investigated. Do not claim that the framework has been empirically validated.
 
 ## Research integrity and data boundaries
 
 - Distinguish biblical principles, testable hypotheses, observed associations, and established empirical findings. Correlation alone cannot establish causation.
-- Verify original sources, authorship, year, methods, and limitations. Do not invent findings, statistics, citations, endorsements, credentials, affiliations, or team members.
-- Never numerically score anyone’s spirituality or salvation or claim to predict conversion or spiritual outcomes. Prioritize human relationships over automated activity.
-- RR-001 and RR-002 already exist as Google Forms in **Remain Research HQ**, an existing Google Workspace system. Do not recreate, modify, or connect to that infrastructure from this site. Keep private spreadsheets, individual data, and secrets out of the repository, website, and build logs.
+- Keep stable RL identifiers for catalog entries. Verify original sources, authorship, year, methods, and limitations. Label possible product applications separately from findings. Track unresolved sources in the [acquisition backlog](docs/EVIDENCE-STANDARDS.md#internal-acquisition-backlog). Do not invent findings, statistics, citations, endorsements, credentials, affiliations, or team members.
+- Never numerically score anyone’s spirituality or salvation, predict conversion or spiritual outcomes, or automate judgments about spiritual maturity. Prioritize human relationships over automated activity.
+- The instrument roadmap covers RR-001 through RR-006. Prioritize development of RR-006, The Untapped Church. RR-001 has been published in Google Forms and recruitment remains disabled through this website. RR-001 and RR-002 already exist as Google Forms in **Remain Research HQ**, an existing Google Workspace system. Do not recreate, modify, or connect to that infrastructure from this site. Keep private spreadsheets, individual data, and secrets out of the repository, website, and build logs.
 - Keep study actions inactive in preview and until the individual study is approved for recruitment and has its approved public URL. The published eligibility and participation copy must match the approved study materials. The preliminary transparency page does not serve as a legal privacy policy or a study consent protocol.
 - Use voluntary participation, collect the minimum necessary in approved study instruments, restrict raw data access, and review aggregate reports for disclosure risk. Potential commercial software applications should be addressed in study-specific disclosures. See [docs/RESEARCH.md](docs/RESEARCH.md).

@@ -1,6 +1,6 @@
 # Remain
 
-**Fruit that remains.** Remain studies how local churches reach people, follow up with new believers, build relationships, and foster lasting Christian discipleship. John 15:16 grounds the initiative.
+**Fruit that remains.** Remain is a Church Discipleship & Mobilization Platform in development. It studies how churches reach people, foster lasting discipleship, equip established believers to serve, and build reciprocal relationships across generations. John 15:16 describes the desired outcome. Ephesians 4:11–12 describes how leaders equip believers for ministry. **Every soul matters. Every saint has a purpose.**
 
 This repository contains the Phase 1 informational preview of [remain.church](https://remain.church). It uses Next.js App Router, strict TypeScript, Tailwind CSS, and Lucide icons. It has no user accounts, database, direct survey intake, or analytics.
 
@@ -28,7 +28,7 @@ npm start
 
 - `content/site.ts` holds the brand, navigation, preview state, study descriptions, eligibility copy, recruitment statuses, and optional public participation URLs.
 - `content/method.ts` holds the four biblical ministry functions.
-- `content/research.ts` holds published references. Each entry needs a unique slug, title, author, publication year, original source URL, category, summary, methodology, and limitations.
+- `content/research.ts` holds published references. Each entry has a permanent catalog identifier, bibliographic and methodological details, source links, findings and limitations where known, data and licensing notes, and a separately labeled possible Remain application.
 - Keep `site.preview` enabled until public recruitment is approved. Each study also requires an approved recruitment status and an approved public URL before the site renders a participation link.
 
 ## Deploy on Vercel
@@ -45,4 +45,7 @@ Preview pages emit `noindex, nofollow`. Crawlers can read those directives, and 
 - [Development roadmap](docs/ROADMAP.md)
 - [Brand guidelines](docs/BRAND.md)
 - [Research standards](docs/RESEARCH.md)
+- [Product requirements](docs/PRODUCT.md)
+- [Mobilization and proposed metrics](docs/MOBILIZATION.md)
+- [Evidence standards and acquisition backlog](docs/EVIDENCE-STANDARDS.md)
 - [Changelog](docs/CHANGELOG.md)
