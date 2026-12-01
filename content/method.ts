@@ -1,0 +1,38 @@
+export const ministryFunctions = [
+  {
+    id: "reach",
+    name: "Andrew",
+    function: "Reach",
+    scripture: "John 1:40–42",
+    biblicalContext: "Andrew finds his brother Simon, tells him about Jesus, and brings him to meet Jesus.",
+    summary: "Make the first connection personal.",
+    practice: "Personal invitations, evangelism, community outreach, and intentional first connections.",
+  },
+  {
+    id: "respond",
+    name: "Ananias",
+    function: "Respond",
+    scripture: "Acts 9:10–19",
+    biblicalContext: "Ananias goes to Saul, calls him brother, and ministers to him personally.",
+    summary: "Follow up with intention and care.",
+    practice: "Personal follow-up, listening to new believers’ questions, and helping them take a next step.",
+  },
+  {
+    id: "connect",
+    name: "Barnabas",
+    function: "Connect",
+    scripture: "Acts 9:26–27",
+    biblicalContext: "Barnabas welcomes Saul and brings him to the apostles when the disciples are afraid of him.",
+    summary: "Help people find friendship and belonging.",
+    practice: "Hospitality, introductions, friendship, encouragement, and inclusion in Christian community.",
+  },
+  {
+    id: "establish",
+    name: "Timothy",
+    function: "Establish",
+    scripture: "1 Thessalonians 3:2 and 2 Timothy 2:2",
+    biblicalContext: "Paul sends Timothy to strengthen believers and later urges him to entrust what he has learned to others who can teach.",
+    summary: "Develop faith that can be passed on.",
+    practice: "Spiritual formation, personal discipleship, biblical instruction, and equipping people to disciple others.",
+  },
+] as const;
