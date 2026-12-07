@@ -2,6 +2,8 @@
 
 Remain studies how churches reach people, follow up, nurture lasting discipleship, and equip established believers for ministry. Its research examines unused ministry capacity, intergenerational relationships, and sustainable service alongside newcomer experiences. John 15:16 describes the outcome we seek. Ephesians 4:11–12 describes leaders’ responsibility to equip believers. The four functions of the Remain Method come from Scripture. Their practical applications are open research questions.
 
+Scripture establishes the convictions behind the work. The research asks how personal evangelism, conversion, follow-up, fellowship, discipleship, and reproduction of ministry relate to one another. Eligible CFM and other Christian churches may contribute. Affiliation is a research variable. See [Remain foundations](REMAIN_FOUNDATIONS.md).
+
 ## Research HQ instruments
 
 | ID | Instrument | Version | Mapped question records | Recruitment target |
@@ -38,4 +40,4 @@ The internal intelligence library contains 21 additional candidate research sour
 
 ## Data protection
 
-The website operates separately from Research HQ. Keep spreadsheet URLs, form editor URLs, research responses, and credentials out of the repository and public site. Participation should be voluntary. Collect only information needed for the approved research purpose and restrict individual response access to authorized administrators. Review grouped results for disclosure risks. Explain possible uses in future commercial software to participants. The website’s preliminary transparency statement does not serve as a legal privacy policy or consent protocol.
+The website operates separately from Research HQ. Keep spreadsheet URLs, form editor URLs, research responses, and credentials out of the repository and public site. Participation should be voluntary. Collect only information needed for the approved research purpose and restrict individual response access to authorized administrators. Review grouped results for disclosure risk before publication. Suppress rates or breakdowns that could identify a person or church. Report unfavorable findings honestly within those safeguards. Explain possible uses in future commercial software to participants. The website’s preliminary transparency statement does not serve as a legal privacy policy or consent protocol.

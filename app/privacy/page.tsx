@@ -1,7 +1,7 @@
 import { PageHeading } from "../../components/editorial";
 import { pageMetadata } from "../../content/metadata";
 
-export const metadata = pageMetadata("Research Transparency", "Read about Remain’s approach to research participation, data protection, and reporting.", "/privacy");
+export const metadata = pageMetadata("Research Transparency", "Learn about voluntary participation in Remain’s research, access to survey responses, and privacy safeguards for reporting.", "/privacy");
 
 export default function PrivacyPage() {
   return (
@@ -17,7 +17,7 @@ export default function PrivacyPage() {
           <div className="transparency-list">
             <section className="prose-layout">
               <h2>Voluntary participation</h2>
-              <div className="prose-copy"><p>Participation is voluntary. You can skip optional questions or stop before submitting your responses.</p></div>
+              <div className="prose-copy"><p>Participation is voluntary. You can skip optional questions or stop before submitting your responses. Your answers can reflect positive or difficult experiences. Review the consent information for the study before you decide to take part.</p></div>
             </section>
             <section className="prose-layout">
               <h2>Data minimization and access</h2>
@@ -25,11 +25,11 @@ export default function PrivacyPage() {
             </section>
             <section className="prose-layout">
               <h2>Reporting</h2>
-              <div className="prose-copy"><p>Remain intends to report results in aggregate and consider whether even grouped results could identify a person or church before publishing them.</p></div>
+              <div className="prose-copy"><p>Remain intends to report grouped results. Before publication, we review whether a small group or combination of responses could identify a person or congregation. We withhold rates or breakdowns that pose that risk.</p></div>
             </section>
             <section className="prose-layout">
-              <h2>Potential software applications</h2>
-              <div className="prose-copy"><p>Research insights may inform future commercial software for church follow-up and discipleship. Study-specific materials should explain relevant uses before anyone decides whether to participate.</p></div>
+              <h2>Possible future tools</h2>
+              <div className="prose-copy"><p>Research may inform future commercial tools that help local churches with follow-up and personal discipleship. Read the study-specific materials for information on relevant uses before choosing whether to take part.</p></div>
             </section>
           </div>
         </div>

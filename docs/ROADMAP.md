@@ -1,12 +1,12 @@
 # Remain roadmap
 
-Only Phase 1 is implemented in this repository. Later phases are proposed and depend on what Remain learns from research and ministry partners.
+The current website presents the [Remain foundations](REMAIN_FOUNDATIONS.md), the proposed framework, published research, and approved study links. Future phases serve the work of the local church under pastoral leadership.
 
 | Phase | Scope |
 | --- | --- |
-| 1 · Research website and identity | Establish the Remain brand and six-route informational preview. Introduce the three configured instruments in preview, the four-function Method with cross-cutting Mobilize, preliminary transparency statement, and expanded research catalog. Capture future product requirements and candidate metrics. |
-| 2 · Participation and publications | Review the integrated RR-006 draft and the updated RR-001 and RR-002 instruments for wording, sampling, and consent. Review candidate sources and disabled hypotheses. Open recruitment after study-specific approval. Publish aggregate results with methods and limitations. Develop educational resources for churches. |
-| 3 · Church accounts and organization | Design church accounts, authentication, organizational roles, and data access boundaries. Evaluate Supabase for these needs. |
-| 4 · Ministry workflows | Build workflows for Reach, Respond, Connect, and Establish. Phase in consent-based mobilization requirements across the four functions as research and safeguarding readiness allow. |
-| 5 · Research-informed recommendations | Evaluate candidate operational metrics before use. Translate appropriate evidence into ministry guidance. Communicate uncertainty and avoid judging individual spirituality or predicting spiritual outcomes. |
-| 6 · Subscriptions and integrations | Add subscription management, reporting, and integrations when product, privacy, and operational requirements are established. |
+| 1 · Website and ministry foundations | Maintain the six-route site and recognizable Remain identity. Explain the fellowship roots, the four ministry functions, Mobilize across all four, and the mission of church planting and world evangelism. |
+| 2 · Participation and research publications | Maintain approved study links in production and preserve preview safeguards. Review the instruments and evidence, report results accurately, and publish grouped findings only after privacy and disclosure review. Release the field guide after the final content and download delivery are approved. |
+| 3 · Church access and privacy | Explore access for local churches with role-appropriate permissions, voluntary disclosure, safeguards for minors, and clear accountability to local pastors. Evaluate Supabase for these needs. |
+| 4 · Personal ministry tools | Explore help for evangelism, follow-up, establishing new converts, pastoral care, fellowship, and personal discipleship. Support apprenticeships and intergenerational impartation under pastor-led decisions. |
+| 5 · Preparing and supporting workers | Explore tools that help pastors develop future workers and help congregations pray, give, and serve in church planting and world evangelism. Review evidence and candidate measures without assessing or ranking individual spirituality. |
+| 6 · Subscriptions and integrations | Consider subscription management, reporting, and integrations once product needs, privacy requirements, and church safeguards are established. |

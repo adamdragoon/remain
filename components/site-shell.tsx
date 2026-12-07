@@ -44,7 +44,8 @@ export function SiteFooter() {
           </nav>
         </div>
         <div className="footer-end">
-          <span>{site.initiative}</span>
+          <span>{site.guidingPrinciple}</span>
+          <Link href="/about">Independently developed by {site.author}</Link>
         </div>
       </div>
     </footer>

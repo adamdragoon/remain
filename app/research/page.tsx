@@ -3,7 +3,26 @@ import { PageHeading } from "../../components/editorial";
 import { pageMetadata } from "../../content/metadata";
 import { publications, researchCategories } from "../../content/research";
 
-export const metadata = pageMetadata("Research Library", "Browse original research, publications, and data on church discipleship and congregational mobilization.", "/research");
+export const metadata = pageMetadata("Research Library", "Read existing church research, its limits, and the questions Remain is asking about evangelism, establishing converts, discipleship, and preparing workers.", "/research");
+
+const researchQuestions = [
+  {
+    title: "What existing research tells us",
+    text: "Church researchers have studied attendance, belonging, volunteering, and organizational growth. Published work describes patterns in who returns, how people form relationships, and how they become involved in serving.",
+  },
+  {
+    title: "Why it matters to the local church",
+    text: "Those patterns can help a pastor ask where people need more personal care. A church that prepares and sends workers may face different questions from a church that organizes ministry around other aims. Local practice affects how to interpret a finding.",
+  },
+  {
+    title: "What existing research does not establish",
+    text: "An association alone cannot show that one ministry practice caused an outcome. Attendance and participation measures cannot establish conversion, spiritual maturity, or the work of the Holy Ghost. The Remain framework draws from Scripture and has not been scientifically validated.",
+  },
+  {
+    title: "What Remain hopes to discover",
+    text: "We want to understand how personal evangelism, conversion, follow-up, fellowship, discipleship, and preparing people to reproduce ministry relate to one another. Studies include eligible people from CFM and other Christian churches. Affiliation is a research variable.",
+  },
+];
 
 const categories = Object.entries(researchCategories).map(([key, label]) => ({
   key,
@@ -15,10 +34,26 @@ export default function ResearchPage() {
   return (
     <>
       <PageHeading label="Remain Research" title="Research library">
-        Explore published research, datasets, and books on how churches reach people, build relationships, and equip believers to serve.
+        Scripture establishes our convictions. Research helps us look carefully at how we put them into practice.
       </PageHeading>
+      <section className="section research-section" aria-label="Reading church research">
+        <div className="shell research-questions">
+          {researchQuestions.map(({ title, text }) => (
+            <article key={title}>
+              <h2>{title}</h2>
+              <p>{text}</p>
+            </article>
+          ))}
+        </div>
+      </section>
       <section className="section">
         <div className="shell">
+          <div className="section-head">
+            <div>
+              <h2>Browse the library</h2>
+              <p>Explore published research, datasets, and books. Each entry distinguishes findings from possible applications and identifies the source’s limitations.</p>
+            </div>
+          </div>
           <nav aria-label="Research categories" className="research-index">
             <ul>
               {categories.map(({ key, label }) => (
@@ -75,7 +110,7 @@ export default function ResearchPage() {
             </section>
           ))}
           <p className="section-note">
-            Remain’s original reports will be added as they are published. <Link href="/participate" className="text-link">Read about our foundational studies</Link>.
+            Remain will publish original findings after review and checks for privacy and disclosure risk. <Link href="/participate" className="text-link">Read about the three studies</Link>.
           </p>
         </div>
       </section>

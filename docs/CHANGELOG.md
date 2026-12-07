@@ -2,6 +2,9 @@
 
 ## Unreleased · Phase 1
 
+- Aligned all six public pages with Remain’s fellowship roots, clarified independent authorship, and added permanent theological and editorial foundations.
+- Illustrated the four ministry functions and Mobilize in relation to their common foundation and mission. Preserved production survey recruitment and kept the future field guide hidden.
+
 - Moved the foundational John 15:16 excerpt into the homepage hero, adopted the NKJV wording across the site, and added the Thomas Nelson copyright attribution.
 - Made Participate the primary homepage action with a link to the study overview.
 - Added RR-006 to the homepage and participation page, updated the RR-001 and RR-002 descriptions, and documented three Research HQ integrations. The site remains in preview with all three participation buttons disabled.
