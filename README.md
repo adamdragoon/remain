@@ -1,6 +1,6 @@
 # Remain
 
-**Fruit that remains.** Remain is a Church Discipleship & Mobilization Platform in development. It studies how churches reach people, foster lasting discipleship, equip established believers to serve, and build reciprocal relationships across generations. John 15:16 describes the desired outcome. Ephesians 4:11–12 describes how leaders equip believers for ministry. **Every soul matters. Every saint has a purpose.**
+**Fruit that remains.** Remain is an independently developed ministry research initiative founded by Adam Dragoon from within Christian Fellowship Ministries. It serves local churches as they reach souls, establish converts, make disciples, and prepare workers for church planting and world evangelism. Its guiding principle is **Strengthen the vision we have inherited.** See [Remain foundations](docs/REMAIN_FOUNDATIONS.md).
 
 This repository contains the public research website at [remain.church](https://remain.church). It uses Next.js App Router, strict TypeScript, Tailwind CSS, and Lucide icons. Open studies link to their Google Forms responder pages. The site does not collect survey responses directly.
 

@@ -7,6 +7,7 @@ export function Study({ survey, showEligibility = false }: Readonly<{
 }>) {
   const Icon = survey.id === "RR-001" ? ClipboardList : UsersRound;
   const href = participationUrl(survey);
+  const status = href ? "Open for responses" : survey.recruitment === "approved" && survey.publicUrl ? "Open on the live site" : "Recruitment closed";
   const Heading = showEligibility ? "h2" : "h3";
 
   return (
@@ -25,7 +26,7 @@ export function Study({ survey, showEligibility = false }: Readonly<{
         </div>
       )}
       <div className="study-footer">
-        <span className="status">{href ? "Open for responses" : "Recruitment closed"}</span>
+        <span className="status">{status}</span>
         {showEligibility && href && (
           <a href={href} className="button button-primary" aria-label={`Take the survey: ${survey.title}`}>Take the survey</a>
         )}

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { site } from "./site";
 
 export function pageMetadata(title: string, description: string, path: string): Metadata {
-  const pageTitle = path === "/" ? `${site.name} — ${site.tagline}` : title;
+  const pageTitle = path === "/" ? `${site.name} | ${site.tagline}` : title;
 
   return {
     title: pageTitle,

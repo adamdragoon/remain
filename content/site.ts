@@ -5,13 +5,14 @@ export const site = {
   origin: "https://remain.church",
   tagline: "Fruit that remains.",
   supportingMessage: "Every soul matters. Every saint has a purpose.",
-  platform: "Church Discipleship & Mobilization Platform",
+  guidingPrinciple: "Strengthen the vision we have inherited.",
+  author: "Adam Dragoon",
   initiative: "Remain Research Initiative",
   description:
-    "Remain studies how local churches reach people, follow up, build relationships across generations, and equip believers for ministry.",
+    "Remain helps local churches reach souls, establish converts, make disciples, and prepare workers for church planting and world evangelism.",
   scripture: {
-    lead: "I chose you and appointed you that you should go and bear fruit, and that",
-    emphasis: "your fruit should remain",
+    lead: "I chose you and appointed you that you should go and bear fruit, and",
+    emphasis: "that your fruit should remain",
     reference: "John 15:16",
     translation: "NKJV, excerpt",
     copyright:
@@ -24,7 +25,7 @@ export const isProductionDeployment = process.env.VERCEL_ENV === "production";
 
 export const navigation = [
   { label: "Research", href: "/research" },
-  { label: "The Method", href: "/method" },
+  { label: "Framework", href: "/method" },
   { label: "About", href: "/about" },
   { label: "Participate", href: "/participate" },
 ] as const;
@@ -49,7 +50,7 @@ export const surveys: readonly Survey[] = [
     title: "The State of Church Follow-Up",
     audience: "Pastors and church leaders",
     description:
-      "How do churches follow up with visitors and new believers? This survey examines outreach, follow-up, discipleship, and retention, along with how churches invite and equip people to serve.",
+      "Tell us how your church reaches people, follows up after they visit or respond to the Gospel, and helps new believers get established. The study also asks how you invite and equip people to serve.",
     eligibility: "Adults aged 18 or older who are familiar with their congregation’s practices and authorized to speak on its behalf. Please submit one response per congregation.",
     recruitment: "approved",
     publicUrl: "https://docs.google.com/forms/d/e/1FAIpQLSfynGE4WnQ4SgkBdrhp0QAkKdKT1J1hKUr56BF6G5HQ5MiYVw/viewform",
@@ -59,7 +60,7 @@ export const surveys: readonly Survey[] = [
     title: "The Discipleship Journey",
     audience: "Individuals with church experience",
     description:
-      "How do people experience church over time? This survey explores follow-up, belonging, spiritual growth, and whether people find opportunities to serve and build relationships across generations.",
+      "Tell us what happened after you first visited a church. The study asks about follow-up, friendships, spiritual growth, opportunities to serve, and relationships across generations.",
     eligibility: "Adults aged 18 or older who have visited a Christian church, whether or not they currently attend.",
     recruitment: "approved",
     publicUrl: "https://docs.google.com/forms/d/e/1FAIpQLSd5pFePT7zPAHF7rwrIr8qfB_4a9DGA0N4ZjRmFqnfDXhUxOg/viewform",
@@ -69,7 +70,7 @@ export const surveys: readonly Survey[] = [
     title: "The Untapped Church",
     audience: "Established churchgoers",
     description:
-      "What helps people serve in ways they can sustain? This study explores unused ministry capacity, personal invitations, reciprocal mentoring across generations, satisfaction with serving, and overextension.",
+      "Tell us what helps you take part in ministry. The study asks about personal invitations, willingness and opportunity to serve, learning across generations, and what makes responsibilities meaningful or difficult to sustain.",
     eligibility: "Adults aged 18 or older who currently attend a Christian congregation at least monthly as circumstances permit and have done so for at least one year.",
     recruitment: "approved",
     publicUrl: "https://docs.google.com/forms/d/e/1FAIpQLSfjZ1grYJLgIOapp_2CxeKR_h1jsfO0t60p40d4dgEHYg-8fw/viewform",
